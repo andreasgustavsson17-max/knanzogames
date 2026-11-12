@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Download Ziffer | Knanzo Games</title><meta name="description" content="Download Ziffer for iPhone and Android. Get the app from the App Store or Google Play."><meta name="theme-color" content="#f7f8f5"><link rel="stylesheet" href="assets/style.css?v=1294c27990c0"></head><body><a class="skip" href="#main">Skip to content</a><header class="header shell"><a class="brand" href="index.html" aria-label="Knanzo Games home"><span class="brand-mark" aria-hidden="true">k</span><span>KNANZO<small>GAMES</small></span></a><nav class="nav" aria-label="Main navigation"><a href="index.html" >Home</a><a href="games.html">Games</a><a class="contact-link" href="support.html" >Support</a></nav></header><main id="main">
+<section class="game-section"><div class="shell game-detail">
+<div class="game-cover ziffer"><span class="status">AVAILABLE NOW</span><img class="game-logo" src="assets/ziffer_logo_v1.png" alt="Ziffer" width="2172" height="724"><img class="mascot" src="assets/sifferi_mascot_v1.png" alt="" width="1200" height="1200"></div>
+<div><p class="eyebrow">Every guess counts</p><h1>Get Ziffer.</h1><p>How close can you get? Put a number on your knowledge, challenge a friend or bring everyone into the same game.</p>
+<p id="download-status" role="status">Choose your app store to download Ziffer.</p>
+<div class="actions"><a class="button" id="app-store" href="https://apps.apple.com/app/id6829199798">App Store<span class="arrow" aria-hidden="true">&#8599;</span></a><a class="button outline" id="google-play" href="https://play.google.com/store/apps/details?id=com.gusten.sifferi_flutter">Google Play<span class="arrow" aria-hidden="true">&#8599;</span></a></div>
+<p class="tiny" style="margin-top:20px">On your phone? We’ll open the right store automatically. You can also choose a store above.</p>
+<div class="legal-links"><a href="games.html#ziffer">About Ziffer</a><a href="ziffer-privacy.html">Privacy</a><a href="support.html">Support</a></div></div>
+</div></section></main><footer class="footer shell"><div class="footer-top"><div><a class="brand" href="index.html" aria-label="Knanzo Games home"><span class="brand-mark" aria-hidden="true">k</span><span>KNANZO<small>GAMES</small></span></a><p class="tiny" style="margin-top:18px">Independent games. Made in Sweden.</p></div><div class="footer-links"><div><b>Explore</b><a href="games.html#ziffer">Ziffer</a><a href="games.html#samba">Samba</a><a href="support.html">Contact &amp; support</a></div><div><b>Ziffer</b><a href="ziffer-privacy.html">Privacy policy</a><a href="ziffer-terms.html">Terms of use</a><a href="ziffer-delete-account.html">Delete your account</a></div></div></div><div class="footer-bottom"><span>&copy; 2026 Knanzo Games</span><span>Sollebrunn, Sweden &middot; <a href="mailto:support@knanzogames.se">support@knanzogames.se</a></span></div></footer><script>
+(() => {
+  const agent = navigator.userAgent || '';
+  const android = /Android/i.test(agent);
+  // iPadOS can request desktop pages using a Mac user agent.
+  const ios = /iPhone|iPad|iPod/i.test(agent) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const storeId = android ? 'google-play' : ios ? 'app-store' : null;
+  if (!storeId) return;
+
+  const link = document.getElementById(storeId);
+  if (!link) return;
+  document.getElementById('download-status').textContent =
+    `Opening ${android ? 'Google Play' : 'the App Store'}… If it doesn’t open, use the buttons below.`;
+  // Replace this page so Back returns to the website instead of redirecting again.
+  window.location.replace(link.href);
+})();
+
+</script></body></html>
