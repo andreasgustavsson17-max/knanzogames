@@ -12,3 +12,7 @@
 @media(max-width:680px){.page-heading:has(+ .legal-shell) h1{font-size:32px;line-height:1.18}.legal-toc{columns:1}.legal-toc summary{cursor:pointer;font-weight:850;padding-bottom:14px}.legal-toc details[open] a{padding-block:3px}}
 @media(max-width:370px){.page-heading:has(+ .legal-shell) h1{font-size:28px}}
 @media print{.header,.footer,.legal-toc,.skip{display:none}.legal-shell{display:block}.shell{width:100%}body{background:white;color:black}.legal-content section{break-inside:avoid}.page-heading{padding:0}}
+
+/* Long provider addresses remain readable on narrow Samba legal pages. */
+.samba-legal .legal-content p{overflow-wrap:anywhere}
+.samba-legal .legal-toc summary{font-weight:850;margin-bottom:16px;cursor:pointer}
